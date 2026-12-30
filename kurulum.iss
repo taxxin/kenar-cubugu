@@ -1,5 +1,5 @@
 ﻿; Derleme: once "dotnet build -c Release", sonra ISCC.exe kurulum.iss
-#define Surum "1.0.0"
+#define Surum "1.0.1"
 
 [Setup]
 AppId={{7C0B6E1D-3B57-4B0E-9E0C-5D1B7A8F2C41}
